@@ -356,6 +356,39 @@ $\nabla = <\frac{\partial}{\partial x}, \frac{\partial}{\partial y}, \frac{\part
 \indent\indent 
 $\nabla f = <\frac{\partial f}{\partial x},\frac{\partial f}{\partial y},\frac{\partial f}{\partial z}>$, gradient; \newline
 \indent\indent
-$\nabla \cdot \vec{F} = <\frac {\partial}{\partial x}, \frac {\partial}{\partial y}, \frac {\partial}{\partial z}> \cdot <P,Q,R> = \frac {\partial P}{\partial x} + \frac {\partial Q}{\partial y} + \frac {\partial R} {\partial z}$; divergence
+$\nabla \cdot \vec{F} = <\frac {\partial}{\partial x}, \frac {\partial}{\partial y}, \frac {\partial}{\partial z}> \cdot <P,Q,R> = \frac {\partial P}{\partial x} + \frac {\partial Q}{\partial y} + \frac {\partial R} {\partial z}$; divergence\newline\newline
+\indent
+\textbf{Work and Fundamental Theorem}\newline
+\indent\indent
+$W = \int_c \vec{F} \cdot \mathrm{d}\vec{r} = \int P\mathrm{d}x + Q\mathrm{d}y + R\mathrm{d}z$, when $\vec{F}$ is conservative\newline
+\indent\indent
+$W = \int_c \nabla f \mathrm{d}\vec{r} = f(p1)-f(p2)$, where $\nabla f  = \vec{F},$ i.e. gradient of $f$ is $\vec{F}$\newline
+\indent\indent
+$\vec{F}\ =\ <P,Q,R>$ ( defined in a simpy connected region ) is a gradient field $\iff$
+$\left\{ 
+  \begin{array}{l}
+	P_y = Q_x\\
+	P_z = R_x\\
+	Q_z = R_y
+  \end{array}
+\right.$\newline
+\indent\indent
+$P\mathrm{d}x+Q\mathrm{d}y+R\mathrm{d}z$ is exact differential ($= \mathrm{d}f$) $iff$
+$\left\{ 
+  \begin{array}{l}
+	P_y = Q_x\\
+	P_z = R_x\\
+	Q_z = R_y
+  \end{array}
+\right.$\newline
+\indent
+\textbf{Curl in 3D}\newline
+\indent\indent
+$if\  \vec{F} = P\vec{i} + Q\vec{j} + R\vec{k}$, then $curl(\vec{F}) = (R_y-Q_z)\vec{i}+(P_z-R_x)\vec{j} + (Q_x-P_y)\vec{k}$\newline
+\indent\indent
+If $\vec{F}$ is defined in a simply connected region, then $\vec{F}$ is conservative $\iff$ $curl(\vec{F}) = 0$\newline
+\indent\indent
+$curl(\vec{F}) = \nabla \times \vec{F} = \begin{bmatrix}\hat{i} & \hat{j} & \hat{k} \\ \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \\P & Q & R\end{bmatrix} = (\frac{\partial}{\partial y}R - \frac{\partial}{\partial z}Q)\hat{i} - (\frac{\partial}{\partial x}R - \frac{\partial}{\partial z}P)\hat{j} + (\frac{\partial}{\partial x}Q - \frac{\partial}{\partial y}P)\hat{k}$
+
 
 \end{document}
