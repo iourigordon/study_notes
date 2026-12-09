@@ -388,7 +388,17 @@ $if\  \vec{F} = P\vec{i} + Q\vec{j} + R\vec{k}$, then $curl(\vec{F}) = (R_y-Q_z)
 \indent\indent
 If $\vec{F}$ is defined in a simply connected region, then $\vec{F}$ is conservative $\iff$ $curl(\vec{F}) = 0$\newline
 \indent\indent
-$curl(\vec{F}) = \nabla \times \vec{F} = \begin{bmatrix}\hat{i} & \hat{j} & \hat{k} \\ \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \\P & Q & R\end{bmatrix} = (\frac{\partial}{\partial y}R - \frac{\partial}{\partial z}Q)\hat{i} - (\frac{\partial}{\partial x}R - \frac{\partial}{\partial z}P)\hat{j} + (\frac{\partial}{\partial x}Q - \frac{\partial}{\partial y}P)\hat{k}$
-
-
+$curl(\vec{F}) = \nabla \times \vec{F} = \begin{bmatrix}\hat{i} & \hat{j} & \hat{k} \\ \frac{\partial}{\partial x} & \frac{\partial}{\partial y} & \frac{\partial}{\partial z} \\P & Q & R\end{bmatrix} = (\frac{\partial}{\partial y}R - \frac{\partial}{\partial z}Q)\hat{i} - (\frac{\partial}{\partial x}R - \frac{\partial}{\partial z}P)\hat{j} + (\frac{\partial}{\partial x}Q - \frac{\partial}{\partial y}P)\hat{k}$\newline
+\indent
+\textbf{Stoke's Theorem}\newline
+\indent\indent
+$\int_C\ \vec{F}\ \mathrm{d}\vec{r} = \int \int_S\ (\nabla \times \vec{F}) \cdot \hat{n}\ \mathrm{d}S$; if $C$ is closed surface and $S$ is any surface bounded by $C$\newline
+\indent\indent
+Orientation:\newline
+\indent\indent\indent
+If I walk along $C$ in the positive direction, with $S$ to my left, then $\hat{n}$ is pointing up.\newline
+\indent\indent\indent
+Thumb along $C$ positively, index tangent to $S$ (towards interior of $S$) then middle finger point $||\ \hat{n}$\newline
+\indent\indent
+Green's theorem is a special case of Stoke's in the $xy$-plane\newline
 \end{document}
